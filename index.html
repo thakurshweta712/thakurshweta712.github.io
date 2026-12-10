@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shweta Thakur — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&family=Caveat:wght@700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- SVG icons used across the page -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="3" y="14" width="5" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="16" y="14" width="5" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-flip" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.6-4.5M4 4v3h3M4 13a8 8 0 0 0 14.6 4.5M20 20v-3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2 10l10-6 10 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a href="#top" class="logo">st<span>.</span></a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#right-now">Right now</a>
+        <a href="#journey">Journey</a>
+        <a href="#work">Work</a>
+        <a href="#my-projects">My projects</a>
+        <a href="#case-studies">Case studies</a>
+        <a href="#contact" class="nav__cta">Let's talk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero glow-br" id="top">
+      <div class="wrap hero__grid">
+        <div class="intro">
+          <p class="hand">hello there, I'm</p>
+          <h1 class="intro__name">Shweta <span class="hl">Thakur</span></h1>
+          <p class="intro__tagline">I hear the problem behind the conversation.</p>
+          <p class="intro__bio">
+            <strong>Product-oriented Project Manager</strong> at Techolution with 2+ years of experience and 8+ projects delivered.
+            I listen for the pain points nobody points out. Instead of stopping at the surface-level complaint, I dig into
+            what's causing it, so we solve the right problem at the root. That's how I decide which feature to build first,
+            and turn it into something everyone can use.
+          </p>
+          <ul class="skills">
+            <li>Led discovery</li>
+            <li>User interviews</li>
+            <li>Backlog &amp; prioritisation</li>
+            <li>Roadmapping</li>
+            <li>Stakeholder alignment</li>
+            <li>AI / LLM products</li>
+          </ul>
+
+          <button class="listen" data-audio="audio/intro.mp4" type="button">
+            <span class="listen__btn"><svg><use href="#i-headphones"/></svg></span>
+            <span class="listen__text"><b>Want to hear it from me?</b><small>Play my 30-second intro</small></span>
+          </button>
+
+          <div class="actions">
+            <a href="#work" class="btn btn--primary">See my work →</a>
+            <a href="assets/Shweta_Thakur_Resume.pdf" class="btn btn--secondary" download="Shweta_Thakur_Resume.pdf">Download CV</a>
+          </div>
+
+          <ul class="stats">
+            <li><strong>2+</strong><span>years of experience</span></li>
+            <li><strong>8+</strong><span>projects delivered successfully</span></li>
+          </ul>
+        </div>
+
+        <div class="badge-stage" aria-label="ID card">
+          <span class="halo" aria-hidden="true"></span>
+          <p class="hint">psst… drag me</p>
+          <div class="lanyard" id="lanyard">
+            <div class="strap"><span>OPEN TO WORK ✦ OPEN TO WORK ✦ OPEN TO WORK ✦ OPEN TO WORK ✦ OPEN TO WORK ✦ OPEN TO WORK ✦</span></div>
+            <div class="clip"></div>
+            <article class="card" id="card">
+              <span class="card__slot"></span>
+              <div class="card__top">
+                <span class="logo logo--sm">st<span>.</span></span>
+                <span class="card__pass">PORTFOLIO PASS</span>
+              </div>
+              <div class="card__photo">
+                <img src="assets/me.jpg" alt="Shweta Thakur" draggable="false" />
+              </div>
+              <div class="card__body">
+                <h2 class="card__name">Shweta Thakur</h2>
+                <p class="card__title">Product-oriented Project Manager</p>
+              </div>
+              <div class="card__footer">
+                <span class="mono">ID · ST-2407</span>
+                <span class="dot-status"><i></i>Available</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RIGHT NOW ================= -->
+    <section class="section glow-tl" id="right-now">
+      <div class="wrap">
+        <div class="head head--split">
+          <div>
+            <p class="hand">where I'm at</p>
+            <h2 class="title">Right now</h2>
+            <p class="sub">What I'm working on and building this month.</p>
+          </div>
+          <span class="updated"><i></i>Updated December 2026</span>
+        </div>
+
+        <!-- Cards and their flipped pages are built from RIGHT_NOW / SIDE_BUILD in data.js -->
+        <div class="board" id="now-board"></div>
+      </div>
+    </section>
+
+    <!-- ================= JOURNEY ================= -->
+    <section class="section glow-br" id="journey">
+      <div class="wrap">
+        <div class="head head--inline">
+          <div>
+            <p class="hand">how I got here</p>
+            <h2 class="title">The journey so far</h2>
+          </div>
+          <p class="sub sub--side">Every step, the same habit: find the real pain point, then let it decide what gets built.</p>
+        </div>
+
+        <div class="road" id="road">
+          <div class="stopcard" id="stopcard" aria-live="polite">
+            <div id="stop-body"></div>
+            <span class="stopcard__pointer" id="stop-pointer"></span>
+          </div>
+          <p class="road__hint hand" id="road-hint">drag me along the road →</p>
+          <svg class="road__svg" id="road-svg" aria-hidden="true"><path id="road-path" /></svg>
+          <div class="road__pins" id="road-pins"></div>
+          <button class="road__handle" id="road-handle" role="slider" aria-label="Journey stop" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1">
+            <svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="road__labels" id="road-labels"></div>
+        </div>
+
+        <!-- mobile: vertical list -->
+        <ol class="road-list" id="road-list"></ol>
+      </div>
+    </section>
+
+    <!-- ================= THE WORK ================= -->
+    <section class="section glow-tl" id="work">
+      <div class="wrap">
+        <div class="head head--inline head--work">
+          <div>
+            <p class="hand">how my work unfolded</p>
+            <h2 class="title">The w<span class="toggle" aria-hidden="true"><i id="toggle-knob"></i></span>rk</h2>
+          </div>
+          <p class="sub sub--side" id="work-sub">Six projects, newest first. Move your cursor to the edge to scroll, and open any card for the full story.</p>
+          <div class="arrows">
+            <button class="arrow" id="work-prev" aria-label="Previous"><svg><use href="#i-chev-l"/></svg></button>
+            <button class="arrow arrow--dark" id="work-next" aria-label="Next"><svg><use href="#i-chev-r"/></svg></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel" id="carousel"></div>
+      <p class="hand carousel__hint" id="carousel-hint">← move your cursor to the edges to scroll →</p>
+    </section>
+
+    <!-- ================= MY PROJECTS ================= -->
+    <section class="section glow-br" id="my-projects">
+      <div class="wrap">
+        <div class="head head--inline">
+          <div>
+            <p class="hand">things I own end to end</p>
+            <h2 class="title">My projects</h2>
+          </div>
+          <p class="sub sub--side">Where I own the whole thing, from the first question to the final build.</p>
+        </div>
+
+        <!-- Cards and their flipped pages are built from SIDE_BUILD / SMART_WASTE in data.js -->
+        <div class="board" id="mine-board"></div>
+      </div>
+    </section>
+
+    <!-- ================= CASE STUDIES ================= -->
+    <section class="section" id="case-studies">
+      <div class="wrap">
+        <div class="head head--inline head--case">
+          <div>
+            <p class="hand">how I think about products</p>
+            <h2 class="title">Case studies</h2>
+          </div>
+          <p class="sub sub--side">Product deep-dives on apps people use every day.</p>
+        </div>
+
+        <!-- Cards and their pages are built from CASE_STUDIES in data.js -->
+        <div class="cases" id="cases"></div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section section--contact" id="contact">
+      <div class="wrap">
+        <div class="band">
+          <div class="band__text">
+          <p class="hand">psst… hiring?</p>
+          <h2 class="band__title">Let's build something people actually want.</h2>
+          <p class="band__sub">I turn messy problems into products people use, and I'm looking for my next one.</p>
+          <div class="band__cta">
+            <a class="btn btn--primary btn--yellow-shadow" href="https://www.linkedin.com/in/shweta-thakur07" target="_blank" rel="noopener">Connect on LinkedIn →</a>
+            <button class="btn btn--secondary" type="button" data-copy-email>Email me</button>
+            <a class="btn btn--secondary" href="assets/Shweta_Thakur_Resume.pdf" download="Shweta_Thakur_Resume.pdf">Resume ↓</a>
+          </div>
+          </div>
+          <figure class="band__photo"><img src="assets/me.jpg" alt="Shweta Thakur" loading="lazy" /></figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>© 2026 Shweta Thakur</span>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="#work">Work</a>
+      <a href="#my-projects">Projects</a>
+      <a href="#case-studies">Case studies</a>
+      <a href="https://www.linkedin.com/in/shweta-thakur07" target="_blank" rel="noopener">LinkedIn</a>
+      <button type="button" data-copy-email>Email</button>
+    </nav>
+    <a class="footer__top" href="#top">Back to top ↑</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>window.CONTACT_EMAIL = "thakur.shweta712@gmail.com";</script>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
