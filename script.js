@@ -308,7 +308,9 @@ const skillsHTML = (skills, hl, withLabel = true) =>
 const chipsHTML = (chips) =>
   chips && chips.length ? `<div class="tl__chips">${chips.map((c) => `<span><b>${c.v}</b>${c.l}</span>`).join("")}</div>` : "";
 const closeBtnHTML = `<button class="story__back story__close" type="button" data-act="back"><svg><use href="#i-x"/></svg>Close</button>`;
-const listenPillHTML = (src, note = "1-minute voice note") => `
+// Voice notes are hidden for now. Set to true to bring back every "Hear it from me" button.
+const SHOW_VOICE_NOTES = false;
+const listenPillHTML = (src, note = "1-minute voice note") => !SHOW_VOICE_NOTES ? "" : `
   <button class="listen listen--pill" data-audio="${src || ""}" type="button">
     <span class="listen__btn"><svg><use href="#i-headphones"/></svg></span>
     <span class="listen__text"><b>Hear it from me</b><small>${note}</small></span>
