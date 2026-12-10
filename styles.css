@@ -204,7 +204,7 @@ svg { display: block; }
 .hint {
   position: absolute; left: calc(50% + 70px); top: 68px;
   font-family: var(--f-hand); font-weight: 700; font-size: 1.4rem; color: var(--soft);
-  transform: rotate(-10deg); white-space: nowrap;
+  transform: rotate(-10deg); white-space: nowrap; line-height: 1.1;
   animation: bob 2.6s ease-in-out infinite;
 }
 @keyframes bob { 50% { translate: 0 -6px; } }
@@ -769,7 +769,7 @@ body.modal-open { overflow: hidden; }
   .story__kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 900px) {
-  .nav__links a:not(.nav__cta) { display: none; }
+  .nav__links a:not(.nav__cta):not(.nav__home) { display: none; }
   .nav__inner { height: 68px; }
   html { scroll-padding-top: 70px; }
 

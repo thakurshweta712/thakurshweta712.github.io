@@ -616,8 +616,7 @@ window.SIDE_BUILD = {
     {
       short: "Solutioning", name: "Solutioning", status: "done",
       text: "Wrote the PRD and designed the architecture. Scoped one loop for the MVP (baseline, compare, diagnose, suggest, re-validate), and finished architecture.",
-      skills: ["Scoping an MVP", "Technical fluency"],
-      post: ""
+      skills: ["Scoping an MVP", "Technical fluency"]
     },
     {
       short: "UX design", name: "UX design", status: "now",
@@ -633,8 +632,7 @@ window.SIDE_BUILD = {
   numbers: [{ v: "~1 wk", l: "to stabilise a migrated prompt today" }],
   posts: [
     { title: "Discovery", text: "Why model migration needs prompt stabilisation", url: "https://lnkd.in/p/diS4TFsY" },
-    { title: "Research", text: "What I learned from interviews and the market", url: "https://lnkd.in/p/dUx4jM4W" },
-    { title: "Solutioning", text: "Coming soon", url: "" }
+    { title: "Research", text: "What I learned from interviews and the market", url: "https://lnkd.in/p/dUx4jM4W" }
   ]
 };
 
